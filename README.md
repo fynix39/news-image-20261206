@@ -19,9 +19,12 @@ competition](https://make.fun/c/news-image-20261206).
 
 ## What's in the image
 
-- **39 stories** (3 BIG + 10 MID + 26 ALSO) across **7 regions** and
+- **45 stories** (3 BIG + 10 MID + 32 ALSO) across **12 regions** and
   **15 fields**, every one date-verified against a dated source to
-  6 December 2026.
+  6 December 2026. (v2: six evening-verified stories added after the
+  21:00 WIB build — the Bondi Beach memorial, the Bank of Japan's planned
+  rate rise, the BBC licence-fee row, Peru's regional runoff, fighting
+  in Somalia's Baidoa, and the ASEAN-Indo-Pacific forum in Indonesia.)
 - A world map with numbered pins for the 13 lead stories, a UTC timeline of
   the day, a stat strip (80 killed in Plateau, Nigeria; 26 dead in the
   Fujian tunnel fire; 1,536,000 teen accounts cut by Meta in Australia;
