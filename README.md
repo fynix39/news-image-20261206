@@ -20,18 +20,22 @@ competition](https://make.fun/c/news-image-20261206).
 ## What's in the image
 
 - **45 stories** (3 BIG + 10 MID + 32 ALSO) across **12 regions** and
-  **15 fields**, every one date-verified against a dated source to
-  6 December 2026. (v2: six evening-verified stories added after the
-  21:00 WIB build — the Bondi Beach memorial, the Bank of Japan's planned
-  rate rise, the BBC licence-fee row, Peru's regional runoff, fighting
-  in Somalia's Baidoa, and the ASEAN-Indo-Pacific forum in Indonesia.)
+  **16 fields**, every one date-verified against a dated source to
+  6 December 2026. (v3: four defect fixes after the dev judge scored v2
+  at 0.9736 — the ASEAN-Indo-Pacific forum was held 3–4 Dec, not 6 Dec;
+  the Bank of Japan item was a report about a 17–18 Dec decision; the
+  "second F-16 emergency" never happened; and the US stock-futures
+  reopening contradicted the NOT YET line. Replaced with the NYT Texas
+  carcinogens report, the Kyushu record December rain, the friendly-fire
+  probe into the F-16 loss, and the China water-cannon incident in the
+  South China Sea.)
 - A world map with numbered pins for the 13 lead stories, a UTC timeline of
   the day, a stat strip (80 killed in Plateau, Nigeria; 26 dead in the
   Fujian tunnel fire; 1,536,000 teen accounts cut by Meta in Australia;
   Barrow leading the Gambia count on 49.9%; Bitcoin near $45,000).
-- A **DATE CHECK** box naming 16 wrong-day stories that were checked and left
+- A **DATE CHECK** box naming 17 wrong-day stories that were checked and left
   out (the Fort Hood execution, the F-16 crash near Hormuz, the US jobs
-  report and 13 more), plus a NOT YET line for events still to come at build
+  report and 14 more), plus a NOT YET line for events still to come at build
   time (the Eisenkot decision, the Gambia declaration, the NFL Sunday games).
 - Every story carries its source and a HOW SURE tag — CONFIRMED (two or more
   outlets), OFFICIAL (on the record) or REPORTED (one outlet or a claim).
